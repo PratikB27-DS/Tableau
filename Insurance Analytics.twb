@@ -1,0 +1,2279 @@
+<?xml version='1.0' encoding='utf-8' ?>
+
+<!-- build 20251.25.0313.2002                               -->
+<workbook original-version='18.1' source-build='2025.1.0 (20251.25.0313.2002)' source-platform='win' version='18.1' xmlns:user='http://www.tableausoftware.com/xml/user'>
+  <document-format-change-manifest>
+    <AnimationOnByDefault />
+    <MarkAnimation />
+    <ObjectModelEncapsulateLegacy />
+    <ObjectModelExtractV2 />
+    <ObjectModelTableType />
+    <SchemaViewerObjectModel />
+    <SheetIdentifierTracking />
+    <SortTagCleanup />
+    <_.fcp.VConnDownstreamExtractsWithWarnings.true...VConnDownstreamExtractsWithWarnings />
+    <WindowsPersistSimpleIdentifiers />
+  </document-format-change-manifest>
+  <preferences>
+    <preference name='ui.encoding.shelf.height' value='24' />
+    <preference name='ui.shelf.height' value='26' />
+  </preferences>
+  <datasources>
+    <datasource caption='insurance (insurance)' inline='true' name='federated.1iorqeq1r20ysr15hy6a90okvbc4' version='18.1'>
+      <connection class='federated'>
+        <named-connections>
+          <named-connection caption='insurance' name='excel-direct.1xrawqh1qj545t1gn8jr00wtmti1'>
+            <connection class='excel-direct' cleaning='no' compat='no' dataRefreshTime='' filename='C:/Users/prati/OneDrive/Desktop/It_V/ItVedant/Tableau/insurance.xlsx' interpretationMode='0' password='' server='' validate='no' />
+          </named-connection>
+        </named-connections>
+        <relation connection='excel-direct.1xrawqh1qj545t1gn8jr00wtmti1' name='insurance' table='[insurance$]' type='table'>
+          <columns gridOrigin='A1:AM1001:no:A1:AM1001:0' header='yes' outcome='2'>
+            <column datatype='integer' name='months_as_customer' ordinal='0' />
+            <column datatype='integer' name='age' ordinal='1' />
+            <column datatype='integer' name='policy_number' ordinal='2' />
+            <column datatype='date' name='policy_bind_date' ordinal='3' />
+            <column datatype='string' name='policy_state' ordinal='4' />
+            <column datatype='string' name='policy_csl' ordinal='5' />
+            <column datatype='integer' name='policy_deductable' ordinal='6' />
+            <column datatype='real' name='policy_annual_premium' ordinal='7' />
+            <column datatype='integer' name='umbrella_limit' ordinal='8' />
+            <column datatype='integer' name='insured_zip' ordinal='9' />
+            <column datatype='string' name='insured_sex' ordinal='10' />
+            <column datatype='string' name='insured_education_level' ordinal='11' />
+            <column datatype='string' name='insured_occupation' ordinal='12' />
+            <column datatype='string' name='insured_hobbies' ordinal='13' />
+            <column datatype='string' name='insured_relationship' ordinal='14' />
+            <column datatype='integer' name='capital-gains' ordinal='15' />
+            <column datatype='integer' name='capital-loss' ordinal='16' />
+            <column datatype='date' name='incident_date' ordinal='17' />
+            <column datatype='string' name='incident_type' ordinal='18' />
+            <column datatype='string' name='collision_type' ordinal='19' />
+            <column datatype='string' name='incident_severity' ordinal='20' />
+            <column datatype='string' name='authorities_contacted' ordinal='21' />
+            <column datatype='string' name='incident_state' ordinal='22' />
+            <column datatype='string' name='incident_city' ordinal='23' />
+            <column datatype='string' name='incident_location' ordinal='24' />
+            <column datatype='integer' name='incident_hour_of_the_day' ordinal='25' />
+            <column datatype='integer' name='number_of_vehicles_involved' ordinal='26' />
+            <column datatype='string' name='property_damage' ordinal='27' />
+            <column datatype='integer' name='bodily_injuries' ordinal='28' />
+            <column datatype='integer' name='witnesses' ordinal='29' />
+            <column datatype='string' name='police_report_available' ordinal='30' />
+            <column datatype='integer' name='total_claim_amount' ordinal='31' />
+            <column datatype='integer' name='injury_claim' ordinal='32' />
+            <column datatype='integer' name='property_claim' ordinal='33' />
+            <column datatype='integer' name='vehicle_claim' ordinal='34' />
+            <column datatype='string' name='auto_make' ordinal='35' />
+            <column datatype='string' name='auto_model' ordinal='36' />
+            <column datatype='integer' name='auto_year' ordinal='37' />
+            <column datatype='string' name='fraud_reported' ordinal='38' />
+          </columns>
+        </relation>
+        <metadata-records>
+          <metadata-record class='capability'>
+            <remote-name />
+            <remote-type>0</remote-type>
+            <parent-name>[insurance]</parent-name>
+            <remote-alias />
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='integer' name='context'>0</attribute>
+              <attribute datatype='string' name='gridOrigin'>&quot;A1:AM1001:no:A1:AM1001:0&quot;</attribute>
+              <attribute datatype='boolean' name='header'>true</attribute>
+              <attribute datatype='integer' name='outcome'>2</attribute>
+            </attributes>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>months_as_customer</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[months_as_customer]</local-name>
+            <parent-name>[insurance]</parent-name>
+            <remote-alias>months_as_customer</remote-alias>
+            <ordinal>0</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;I8&quot;</attribute>
+            </attributes>
+            <object-id>[insurance_D4CD2126C51F4489B88E774670F00B53]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>age</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[age]</local-name>
+            <parent-name>[insurance]</parent-name>
+            <remote-alias>age</remote-alias>
+            <ordinal>1</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;I8&quot;</attribute>
+            </attributes>
+            <object-id>[insurance_D4CD2126C51F4489B88E774670F00B53]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>policy_number</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[policy_number]</local-name>
+            <parent-name>[insurance]</parent-name>
+            <remote-alias>policy_number</remote-alias>
+            <ordinal>2</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;I8&quot;</attribute>
+            </attributes>
+            <object-id>[insurance_D4CD2126C51F4489B88E774670F00B53]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>policy_bind_date</remote-name>
+            <remote-type>7</remote-type>
+            <local-name>[policy_bind_date]</local-name>
+            <parent-name>[insurance]</parent-name>
+            <remote-alias>policy_bind_date</remote-alias>
+            <ordinal>3</ordinal>
+            <local-type>date</local-type>
+            <aggregation>Year</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;DATE&quot;</attribute>
+            </attributes>
+            <object-id>[insurance_D4CD2126C51F4489B88E774670F00B53]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>policy_state</remote-name>
+            <remote-type>130</remote-type>
+            <local-name>[policy_state]</local-name>
+            <parent-name>[insurance]</parent-name>
+            <remote-alias>policy_state</remote-alias>
+            <ordinal>4</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <collation flag='1' name='LEN_RIN_S2' />
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;WSTR&quot;</attribute>
+            </attributes>
+            <object-id>[insurance_D4CD2126C51F4489B88E774670F00B53]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>policy_csl</remote-name>
+            <remote-type>130</remote-type>
+            <local-name>[policy_csl]</local-name>
+            <parent-name>[insurance]</parent-name>
+            <remote-alias>policy_csl</remote-alias>
+            <ordinal>5</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <collation flag='1' name='LEN_RIN_S2' />
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;WSTR&quot;</attribute>
+            </attributes>
+            <object-id>[insurance_D4CD2126C51F4489B88E774670F00B53]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>policy_deductable</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[policy_deductable]</local-name>
+            <parent-name>[insurance]</parent-name>
+            <remote-alias>policy_deductable</remote-alias>
+            <ordinal>6</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;I8&quot;</attribute>
+            </attributes>
+            <object-id>[insurance_D4CD2126C51F4489B88E774670F00B53]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>policy_annual_premium</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[policy_annual_premium]</local-name>
+            <parent-name>[insurance]</parent-name>
+            <remote-alias>policy_annual_premium</remote-alias>
+            <ordinal>7</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <precision>15</precision>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;R8&quot;</attribute>
+            </attributes>
+            <object-id>[insurance_D4CD2126C51F4489B88E774670F00B53]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>umbrella_limit</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[umbrella_limit]</local-name>
+            <parent-name>[insurance]</parent-name>
+            <remote-alias>umbrella_limit</remote-alias>
+            <ordinal>8</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;I8&quot;</attribute>
+            </attributes>
+            <object-id>[insurance_D4CD2126C51F4489B88E774670F00B53]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>insured_zip</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[insured_zip]</local-name>
+            <parent-name>[insurance]</parent-name>
+            <remote-alias>insured_zip</remote-alias>
+            <ordinal>9</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;I8&quot;</attribute>
+            </attributes>
+            <object-id>[insurance_D4CD2126C51F4489B88E774670F00B53]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>insured_sex</remote-name>
+            <remote-type>130</remote-type>
+            <local-name>[insured_sex]</local-name>
+            <parent-name>[insurance]</parent-name>
+            <remote-alias>insured_sex</remote-alias>
+            <ordinal>10</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <collation flag='1' name='LEN_RIN_S2' />
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;WSTR&quot;</attribute>
+            </attributes>
+            <object-id>[insurance_D4CD2126C51F4489B88E774670F00B53]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>insured_education_level</remote-name>
+            <remote-type>130</remote-type>
+            <local-name>[insured_education_level]</local-name>
+            <parent-name>[insurance]</parent-name>
+            <remote-alias>insured_education_level</remote-alias>
+            <ordinal>11</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <collation flag='1' name='LEN_RIN_S2' />
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;WSTR&quot;</attribute>
+            </attributes>
+            <object-id>[insurance_D4CD2126C51F4489B88E774670F00B53]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>insured_occupation</remote-name>
+            <remote-type>130</remote-type>
+            <local-name>[insured_occupation]</local-name>
+            <parent-name>[insurance]</parent-name>
+            <remote-alias>insured_occupation</remote-alias>
+            <ordinal>12</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <collation flag='1' name='LEN_RIN_S2' />
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;WSTR&quot;</attribute>
+            </attributes>
+            <object-id>[insurance_D4CD2126C51F4489B88E774670F00B53]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>insured_hobbies</remote-name>
+            <remote-type>130</remote-type>
+            <local-name>[insured_hobbies]</local-name>
+            <parent-name>[insurance]</parent-name>
+            <remote-alias>insured_hobbies</remote-alias>
+            <ordinal>13</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <collation flag='1' name='LEN_RIN_S2' />
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;WSTR&quot;</attribute>
+            </attributes>
+            <object-id>[insurance_D4CD2126C51F4489B88E774670F00B53]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>insured_relationship</remote-name>
+            <remote-type>130</remote-type>
+            <local-name>[insured_relationship]</local-name>
+            <parent-name>[insurance]</parent-name>
+            <remote-alias>insured_relationship</remote-alias>
+            <ordinal>14</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <collation flag='1' name='LEN_RIN_S2' />
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;WSTR&quot;</attribute>
+            </attributes>
+            <object-id>[insurance_D4CD2126C51F4489B88E774670F00B53]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>capital-gains</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[capital-gains]</local-name>
+            <parent-name>[insurance]</parent-name>
+            <remote-alias>capital-gains</remote-alias>
+            <ordinal>15</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;I8&quot;</attribute>
+            </attributes>
+            <object-id>[insurance_D4CD2126C51F4489B88E774670F00B53]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>capital-loss</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[capital-loss]</local-name>
+            <parent-name>[insurance]</parent-name>
+            <remote-alias>capital-loss</remote-alias>
+            <ordinal>16</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;I8&quot;</attribute>
+            </attributes>
+            <object-id>[insurance_D4CD2126C51F4489B88E774670F00B53]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>incident_date</remote-name>
+            <remote-type>7</remote-type>
+            <local-name>[incident_date]</local-name>
+            <parent-name>[insurance]</parent-name>
+            <remote-alias>incident_date</remote-alias>
+            <ordinal>17</ordinal>
+            <local-type>date</local-type>
+            <aggregation>Year</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;DATE&quot;</attribute>
+            </attributes>
+            <object-id>[insurance_D4CD2126C51F4489B88E774670F00B53]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>incident_type</remote-name>
+            <remote-type>130</remote-type>
+            <local-name>[incident_type]</local-name>
+            <parent-name>[insurance]</parent-name>
+            <remote-alias>incident_type</remote-alias>
+            <ordinal>18</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <collation flag='1' name='LEN_RIN_S2' />
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;WSTR&quot;</attribute>
+            </attributes>
+            <object-id>[insurance_D4CD2126C51F4489B88E774670F00B53]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>collision_type</remote-name>
+            <remote-type>130</remote-type>
+            <local-name>[collision_type]</local-name>
+            <parent-name>[insurance]</parent-name>
+            <remote-alias>collision_type</remote-alias>
+            <ordinal>19</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <collation flag='1' name='LEN_RIN_S2' />
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;WSTR&quot;</attribute>
+            </attributes>
+            <object-id>[insurance_D4CD2126C51F4489B88E774670F00B53]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>incident_severity</remote-name>
+            <remote-type>130</remote-type>
+            <local-name>[incident_severity]</local-name>
+            <parent-name>[insurance]</parent-name>
+            <remote-alias>incident_severity</remote-alias>
+            <ordinal>20</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <collation flag='1' name='LEN_RIN_S2' />
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;WSTR&quot;</attribute>
+            </attributes>
+            <object-id>[insurance_D4CD2126C51F4489B88E774670F00B53]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>authorities_contacted</remote-name>
+            <remote-type>130</remote-type>
+            <local-name>[authorities_contacted]</local-name>
+            <parent-name>[insurance]</parent-name>
+            <remote-alias>authorities_contacted</remote-alias>
+            <ordinal>21</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <collation flag='1' name='LEN_RIN_S2' />
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;WSTR&quot;</attribute>
+            </attributes>
+            <object-id>[insurance_D4CD2126C51F4489B88E774670F00B53]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>incident_state</remote-name>
+            <remote-type>130</remote-type>
+            <local-name>[incident_state]</local-name>
+            <parent-name>[insurance]</parent-name>
+            <remote-alias>incident_state</remote-alias>
+            <ordinal>22</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <collation flag='1' name='LEN_RIN_S2' />
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;WSTR&quot;</attribute>
+            </attributes>
+            <object-id>[insurance_D4CD2126C51F4489B88E774670F00B53]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>incident_city</remote-name>
+            <remote-type>130</remote-type>
+            <local-name>[incident_city]</local-name>
+            <parent-name>[insurance]</parent-name>
+            <remote-alias>incident_city</remote-alias>
+            <ordinal>23</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <collation flag='1' name='LEN_RIN_S2' />
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;WSTR&quot;</attribute>
+            </attributes>
+            <object-id>[insurance_D4CD2126C51F4489B88E774670F00B53]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>incident_location</remote-name>
+            <remote-type>130</remote-type>
+            <local-name>[incident_location]</local-name>
+            <parent-name>[insurance]</parent-name>
+            <remote-alias>incident_location</remote-alias>
+            <ordinal>24</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <collation flag='1' name='LEN_RIN_S2' />
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;WSTR&quot;</attribute>
+            </attributes>
+            <object-id>[insurance_D4CD2126C51F4489B88E774670F00B53]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>incident_hour_of_the_day</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[incident_hour_of_the_day]</local-name>
+            <parent-name>[insurance]</parent-name>
+            <remote-alias>incident_hour_of_the_day</remote-alias>
+            <ordinal>25</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;I8&quot;</attribute>
+            </attributes>
+            <object-id>[insurance_D4CD2126C51F4489B88E774670F00B53]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>number_of_vehicles_involved</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[number_of_vehicles_involved]</local-name>
+            <parent-name>[insurance]</parent-name>
+            <remote-alias>number_of_vehicles_involved</remote-alias>
+            <ordinal>26</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;I8&quot;</attribute>
+            </attributes>
+            <object-id>[insurance_D4CD2126C51F4489B88E774670F00B53]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>property_damage</remote-name>
+            <remote-type>130</remote-type>
+            <local-name>[property_damage]</local-name>
+            <parent-name>[insurance]</parent-name>
+            <remote-alias>property_damage</remote-alias>
+            <ordinal>27</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <collation flag='1' name='LEN_RIN_S2' />
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;WSTR&quot;</attribute>
+            </attributes>
+            <object-id>[insurance_D4CD2126C51F4489B88E774670F00B53]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>bodily_injuries</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[bodily_injuries]</local-name>
+            <parent-name>[insurance]</parent-name>
+            <remote-alias>bodily_injuries</remote-alias>
+            <ordinal>28</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;I8&quot;</attribute>
+            </attributes>
+            <object-id>[insurance_D4CD2126C51F4489B88E774670F00B53]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>witnesses</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[witnesses]</local-name>
+            <parent-name>[insurance]</parent-name>
+            <remote-alias>witnesses</remote-alias>
+            <ordinal>29</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;I8&quot;</attribute>
+            </attributes>
+            <object-id>[insurance_D4CD2126C51F4489B88E774670F00B53]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>police_report_available</remote-name>
+            <remote-type>130</remote-type>
+            <local-name>[police_report_available]</local-name>
+            <parent-name>[insurance]</parent-name>
+            <remote-alias>police_report_available</remote-alias>
+            <ordinal>30</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <collation flag='1' name='LEN_RIN_S2' />
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;WSTR&quot;</attribute>
+            </attributes>
+            <object-id>[insurance_D4CD2126C51F4489B88E774670F00B53]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>total_claim_amount</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[total_claim_amount]</local-name>
+            <parent-name>[insurance]</parent-name>
+            <remote-alias>total_claim_amount</remote-alias>
+            <ordinal>31</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;I8&quot;</attribute>
+            </attributes>
+            <object-id>[insurance_D4CD2126C51F4489B88E774670F00B53]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>injury_claim</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[injury_claim]</local-name>
+            <parent-name>[insurance]</parent-name>
+            <remote-alias>injury_claim</remote-alias>
+            <ordinal>32</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;I8&quot;</attribute>
+            </attributes>
+            <object-id>[insurance_D4CD2126C51F4489B88E774670F00B53]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>property_claim</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[property_claim]</local-name>
+            <parent-name>[insurance]</parent-name>
+            <remote-alias>property_claim</remote-alias>
+            <ordinal>33</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;I8&quot;</attribute>
+            </attributes>
+            <object-id>[insurance_D4CD2126C51F4489B88E774670F00B53]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>vehicle_claim</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[vehicle_claim]</local-name>
+            <parent-name>[insurance]</parent-name>
+            <remote-alias>vehicle_claim</remote-alias>
+            <ordinal>34</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;I8&quot;</attribute>
+            </attributes>
+            <object-id>[insurance_D4CD2126C51F4489B88E774670F00B53]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>auto_make</remote-name>
+            <remote-type>130</remote-type>
+            <local-name>[auto_make]</local-name>
+            <parent-name>[insurance]</parent-name>
+            <remote-alias>auto_make</remote-alias>
+            <ordinal>35</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <collation flag='1' name='LEN_RIN_S2' />
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;WSTR&quot;</attribute>
+            </attributes>
+            <object-id>[insurance_D4CD2126C51F4489B88E774670F00B53]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>auto_model</remote-name>
+            <remote-type>130</remote-type>
+            <local-name>[auto_model]</local-name>
+            <parent-name>[insurance]</parent-name>
+            <remote-alias>auto_model</remote-alias>
+            <ordinal>36</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <collation flag='1' name='LEN_RIN_S2' />
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;WSTR&quot;</attribute>
+            </attributes>
+            <object-id>[insurance_D4CD2126C51F4489B88E774670F00B53]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>auto_year</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[auto_year]</local-name>
+            <parent-name>[insurance]</parent-name>
+            <remote-alias>auto_year</remote-alias>
+            <ordinal>37</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;I8&quot;</attribute>
+            </attributes>
+            <object-id>[insurance_D4CD2126C51F4489B88E774670F00B53]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>fraud_reported</remote-name>
+            <remote-type>130</remote-type>
+            <local-name>[fraud_reported]</local-name>
+            <parent-name>[insurance]</parent-name>
+            <remote-alias>fraud_reported</remote-alias>
+            <ordinal>38</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <collation flag='1' name='LEN_RIN_S2' />
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;WSTR&quot;</attribute>
+            </attributes>
+            <object-id>[insurance_D4CD2126C51F4489B88E774670F00B53]</object-id>
+          </metadata-record>
+        </metadata-records>
+      </connection>
+      <aliases enabled='yes' />
+      <column caption='insurance' datatype='table' name='[__tableau_internal_object_id__].[insurance_D4CD2126C51F4489B88E774670F00B53]' role='measure' type='quantitative' />
+      <column caption='Age' datatype='integer' name='[age]' role='measure' type='quantitative' />
+      <column caption='Authorities Contacted' datatype='string' name='[authorities_contacted]' role='dimension' type='nominal' />
+      <column caption='Auto Make' datatype='string' name='[auto_make]' role='dimension' type='nominal' />
+      <column caption='Auto Model' datatype='string' name='[auto_model]' role='dimension' type='nominal' />
+      <column caption='Auto Year' datatype='integer' name='[auto_year]' role='dimension' type='quantitative' />
+      <column caption='Bodily Injuries' datatype='integer' name='[bodily_injuries]' role='measure' type='quantitative' />
+      <column caption='Capital-Gains' datatype='integer' name='[capital-gains]' role='measure' type='quantitative' />
+      <column caption='Capital-Loss' datatype='integer' name='[capital-loss]' role='measure' type='quantitative' />
+      <column caption='Collision Type' datatype='string' name='[collision_type]' role='dimension' type='nominal' />
+      <column caption='Fraud Reported' datatype='string' name='[fraud_reported]' role='dimension' type='nominal' />
+      <column caption='Incident City' datatype='string' name='[incident_city]' role='dimension' semantic-role='[City].[Name]' type='nominal' />
+      <column caption='Incident Date' datatype='date' name='[incident_date]' role='dimension' type='ordinal' />
+      <column caption='Incident Hour Of The Day' datatype='integer' name='[incident_hour_of_the_day]' role='dimension' type='quantitative' />
+      <column caption='Incident Location' datatype='string' name='[incident_location]' role='dimension' type='nominal' />
+      <column caption='Incident Severity' datatype='string' name='[incident_severity]' role='dimension' type='nominal' />
+      <column caption='Incident State' datatype='string' name='[incident_state]' role='dimension' semantic-role='[State].[Name]' type='nominal' />
+      <column caption='Incident Type' datatype='string' name='[incident_type]' role='dimension' type='nominal' />
+      <column caption='Injury Claim' datatype='integer' name='[injury_claim]' role='measure' type='quantitative' />
+      <column caption='Insured Education Level' datatype='string' name='[insured_education_level]' role='dimension' type='nominal' />
+      <column caption='Insured Hobbies' datatype='string' name='[insured_hobbies]' role='dimension' type='nominal' />
+      <column caption='Insured Occupation' datatype='string' name='[insured_occupation]' role='dimension' type='nominal' />
+      <column caption='Insured Relationship' datatype='string' name='[insured_relationship]' role='dimension' type='nominal' />
+      <column caption='Insured Sex' datatype='string' name='[insured_sex]' role='dimension' type='nominal' />
+      <column aggregation='Sum' caption='Insured Zip' datatype='integer' default-format='*00000' name='[insured_zip]' role='dimension' semantic-role='[ZipCode].[Name]' type='ordinal' />
+      <column caption='Months As Customer' datatype='integer' name='[months_as_customer]' role='measure' type='quantitative' />
+      <column caption='Number Of Vehicles Involved' datatype='integer' name='[number_of_vehicles_involved]' role='measure' type='quantitative' />
+      <column caption='Police Report Available' datatype='string' name='[police_report_available]' role='dimension' type='nominal' />
+      <column caption='Policy Annual Premium' datatype='real' name='[policy_annual_premium]' role='measure' type='quantitative' />
+      <column caption='Policy Bind Date' datatype='date' name='[policy_bind_date]' role='dimension' type='ordinal' />
+      <column caption='Policy Csl' datatype='string' name='[policy_csl]' role='dimension' type='nominal' />
+      <column caption='Policy Deductable' datatype='integer' name='[policy_deductable]' role='measure' type='quantitative' />
+      <column caption='Policy Number' datatype='integer' name='[policy_number]' role='dimension' type='ordinal' />
+      <column caption='Policy State' datatype='string' name='[policy_state]' role='dimension' semantic-role='[State].[Name]' type='nominal' />
+      <column caption='Property Claim' datatype='integer' name='[property_claim]' role='measure' type='quantitative' />
+      <column caption='Property Damage' datatype='string' name='[property_damage]' role='dimension' type='nominal' />
+      <column caption='Total Claim Amount' datatype='integer' name='[total_claim_amount]' role='measure' type='quantitative' />
+      <column caption='Umbrella Limit' datatype='integer' name='[umbrella_limit]' role='measure' type='quantitative' />
+      <column caption='Vehicle Claim' datatype='integer' name='[vehicle_claim]' role='measure' type='quantitative' />
+      <column caption='Witnesses' datatype='integer' name='[witnesses]' role='measure' type='quantitative' />
+      <column-instance column='[Forecast Indicator]' derivation='None' forecast-column-base='[Forecast Indicator]' forecast-column-type='forecast-indicator' name='[none:Forecast Indicator:nk]' pivot='key' type='nominal' />
+      <extract _.fcp.VConnDownstreamExtractsWithWarnings.true...user-specific='false' count='-1' enabled='true' object-id='' units='records'>
+        <connection access_mode='readonly' author-locale='en_US' class='hyper' dbname='C:/Users/prati/AppData/Local/Temp/TableauTemp/#TableauTemp_1h15zn804clc3d1arpx3o0z1s0mh.hyper' default-settings='hyper' schema='Extract' sslmode='' tablename='Extract' update-time='05/31/2025 06:35:13 AM' username='tableau_internal_user'>
+          <relation name='Extract' table='[Extract].[Extract]' type='table' />
+          <metadata-records>
+            <metadata-record class='column'>
+              <remote-name>months_as_customer</remote-name>
+              <remote-type>20</remote-type>
+              <local-name>[months_as_customer]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>months_as_customer</remote-alias>
+              <ordinal>0</ordinal>
+              <family>insurance</family>
+              <local-type>integer</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>391</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[insurance_D4CD2126C51F4489B88E774670F00B53]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>age</remote-name>
+              <remote-type>20</remote-type>
+              <local-name>[age]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>age</remote-alias>
+              <ordinal>1</ordinal>
+              <family>insurance</family>
+              <local-type>integer</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>46</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[insurance_D4CD2126C51F4489B88E774670F00B53]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>policy_number</remote-name>
+              <remote-type>20</remote-type>
+              <local-name>[policy_number]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>policy_number</remote-alias>
+              <ordinal>2</ordinal>
+              <family>insurance</family>
+              <local-type>integer</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>1000</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[insurance_D4CD2126C51F4489B88E774670F00B53]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>policy_bind_date</remote-name>
+              <remote-type>133</remote-type>
+              <local-name>[policy_bind_date]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>policy_bind_date</remote-alias>
+              <ordinal>3</ordinal>
+              <family>insurance</family>
+              <local-type>date</local-type>
+              <aggregation>Year</aggregation>
+              <approx-count>951</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[insurance_D4CD2126C51F4489B88E774670F00B53]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>policy_state</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[policy_state]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>policy_state</remote-alias>
+              <ordinal>4</ordinal>
+              <family>insurance</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>3</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='1' name='LEN_RIN_S2' />
+              <object-id>[insurance_D4CD2126C51F4489B88E774670F00B53]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>policy_csl</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[policy_csl]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>policy_csl</remote-alias>
+              <ordinal>5</ordinal>
+              <family>insurance</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>3</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='1' name='LEN_RIN_S2' />
+              <object-id>[insurance_D4CD2126C51F4489B88E774670F00B53]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>policy_deductable</remote-name>
+              <remote-type>20</remote-type>
+              <local-name>[policy_deductable]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>policy_deductable</remote-alias>
+              <ordinal>6</ordinal>
+              <family>insurance</family>
+              <local-type>integer</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>3</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[insurance_D4CD2126C51F4489B88E774670F00B53]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>policy_annual_premium</remote-name>
+              <remote-type>5</remote-type>
+              <local-name>[policy_annual_premium]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>policy_annual_premium</remote-alias>
+              <ordinal>7</ordinal>
+              <family>insurance</family>
+              <local-type>real</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>991</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[insurance_D4CD2126C51F4489B88E774670F00B53]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>umbrella_limit</remote-name>
+              <remote-type>20</remote-type>
+              <local-name>[umbrella_limit]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>umbrella_limit</remote-alias>
+              <ordinal>8</ordinal>
+              <family>insurance</family>
+              <local-type>integer</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>11</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[insurance_D4CD2126C51F4489B88E774670F00B53]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>insured_zip</remote-name>
+              <remote-type>20</remote-type>
+              <local-name>[insured_zip]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>insured_zip</remote-alias>
+              <ordinal>9</ordinal>
+              <family>insurance</family>
+              <local-type>integer</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>995</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[insurance_D4CD2126C51F4489B88E774670F00B53]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>insured_sex</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[insured_sex]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>insured_sex</remote-alias>
+              <ordinal>10</ordinal>
+              <family>insurance</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>2</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='1' name='LEN_RIN_S2' />
+              <object-id>[insurance_D4CD2126C51F4489B88E774670F00B53]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>insured_education_level</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[insured_education_level]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>insured_education_level</remote-alias>
+              <ordinal>11</ordinal>
+              <family>insurance</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>7</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='1' name='LEN_RIN_S2' />
+              <object-id>[insurance_D4CD2126C51F4489B88E774670F00B53]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>insured_occupation</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[insured_occupation]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>insured_occupation</remote-alias>
+              <ordinal>12</ordinal>
+              <family>insurance</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>14</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='1' name='LEN_RIN_S2' />
+              <object-id>[insurance_D4CD2126C51F4489B88E774670F00B53]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>insured_hobbies</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[insured_hobbies]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>insured_hobbies</remote-alias>
+              <ordinal>13</ordinal>
+              <family>insurance</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>20</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='1' name='LEN_RIN_S2' />
+              <object-id>[insurance_D4CD2126C51F4489B88E774670F00B53]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>insured_relationship</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[insured_relationship]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>insured_relationship</remote-alias>
+              <ordinal>14</ordinal>
+              <family>insurance</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>6</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='1' name='LEN_RIN_S2' />
+              <object-id>[insurance_D4CD2126C51F4489B88E774670F00B53]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>capital-gains</remote-name>
+              <remote-type>20</remote-type>
+              <local-name>[capital-gains]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>capital-gains</remote-alias>
+              <ordinal>15</ordinal>
+              <family>insurance</family>
+              <local-type>integer</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>338</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[insurance_D4CD2126C51F4489B88E774670F00B53]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>capital-loss</remote-name>
+              <remote-type>20</remote-type>
+              <local-name>[capital-loss]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>capital-loss</remote-alias>
+              <ordinal>16</ordinal>
+              <family>insurance</family>
+              <local-type>integer</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>354</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[insurance_D4CD2126C51F4489B88E774670F00B53]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>incident_date</remote-name>
+              <remote-type>133</remote-type>
+              <local-name>[incident_date]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>incident_date</remote-alias>
+              <ordinal>17</ordinal>
+              <family>insurance</family>
+              <local-type>date</local-type>
+              <aggregation>Year</aggregation>
+              <approx-count>60</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[insurance_D4CD2126C51F4489B88E774670F00B53]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>incident_type</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[incident_type]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>incident_type</remote-alias>
+              <ordinal>18</ordinal>
+              <family>insurance</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>4</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='1' name='LEN_RIN_S2' />
+              <object-id>[insurance_D4CD2126C51F4489B88E774670F00B53]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>collision_type</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[collision_type]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>collision_type</remote-alias>
+              <ordinal>19</ordinal>
+              <family>insurance</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>4</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='1' name='LEN_RIN_S2' />
+              <object-id>[insurance_D4CD2126C51F4489B88E774670F00B53]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>incident_severity</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[incident_severity]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>incident_severity</remote-alias>
+              <ordinal>20</ordinal>
+              <family>insurance</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>4</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='1' name='LEN_RIN_S2' />
+              <object-id>[insurance_D4CD2126C51F4489B88E774670F00B53]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>authorities_contacted</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[authorities_contacted]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>authorities_contacted</remote-alias>
+              <ordinal>21</ordinal>
+              <family>insurance</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>5</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='1' name='LEN_RIN_S2' />
+              <object-id>[insurance_D4CD2126C51F4489B88E774670F00B53]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>incident_state</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[incident_state]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>incident_state</remote-alias>
+              <ordinal>22</ordinal>
+              <family>insurance</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>7</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='1' name='LEN_RIN_S2' />
+              <object-id>[insurance_D4CD2126C51F4489B88E774670F00B53]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>incident_city</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[incident_city]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>incident_city</remote-alias>
+              <ordinal>23</ordinal>
+              <family>insurance</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>7</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='1' name='LEN_RIN_S2' />
+              <object-id>[insurance_D4CD2126C51F4489B88E774670F00B53]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>incident_location</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[incident_location]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>incident_location</remote-alias>
+              <ordinal>24</ordinal>
+              <family>insurance</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>1000</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='1' name='LEN_RIN_S2' />
+              <object-id>[insurance_D4CD2126C51F4489B88E774670F00B53]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>incident_hour_of_the_day</remote-name>
+              <remote-type>20</remote-type>
+              <local-name>[incident_hour_of_the_day]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>incident_hour_of_the_day</remote-alias>
+              <ordinal>25</ordinal>
+              <family>insurance</family>
+              <local-type>integer</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>24</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[insurance_D4CD2126C51F4489B88E774670F00B53]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>number_of_vehicles_involved</remote-name>
+              <remote-type>20</remote-type>
+              <local-name>[number_of_vehicles_involved]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>number_of_vehicles_involved</remote-alias>
+              <ordinal>26</ordinal>
+              <family>insurance</family>
+              <local-type>integer</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>4</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[insurance_D4CD2126C51F4489B88E774670F00B53]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>property_damage</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[property_damage]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>property_damage</remote-alias>
+              <ordinal>27</ordinal>
+              <family>insurance</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>3</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='1' name='LEN_RIN_S2' />
+              <object-id>[insurance_D4CD2126C51F4489B88E774670F00B53]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>bodily_injuries</remote-name>
+              <remote-type>20</remote-type>
+              <local-name>[bodily_injuries]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>bodily_injuries</remote-alias>
+              <ordinal>28</ordinal>
+              <family>insurance</family>
+              <local-type>integer</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>3</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[insurance_D4CD2126C51F4489B88E774670F00B53]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>witnesses</remote-name>
+              <remote-type>20</remote-type>
+              <local-name>[witnesses]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>witnesses</remote-alias>
+              <ordinal>29</ordinal>
+              <family>insurance</family>
+              <local-type>integer</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>4</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[insurance_D4CD2126C51F4489B88E774670F00B53]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>police_report_available</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[police_report_available]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>police_report_available</remote-alias>
+              <ordinal>30</ordinal>
+              <family>insurance</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>3</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='1' name='LEN_RIN_S2' />
+              <object-id>[insurance_D4CD2126C51F4489B88E774670F00B53]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>total_claim_amount</remote-name>
+              <remote-type>20</remote-type>
+              <local-name>[total_claim_amount]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>total_claim_amount</remote-alias>
+              <ordinal>31</ordinal>
+              <family>insurance</family>
+              <local-type>integer</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>763</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[insurance_D4CD2126C51F4489B88E774670F00B53]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>injury_claim</remote-name>
+              <remote-type>20</remote-type>
+              <local-name>[injury_claim]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>injury_claim</remote-alias>
+              <ordinal>32</ordinal>
+              <family>insurance</family>
+              <local-type>integer</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>638</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[insurance_D4CD2126C51F4489B88E774670F00B53]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>property_claim</remote-name>
+              <remote-type>20</remote-type>
+              <local-name>[property_claim]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>property_claim</remote-alias>
+              <ordinal>33</ordinal>
+              <family>insurance</family>
+              <local-type>integer</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>626</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[insurance_D4CD2126C51F4489B88E774670F00B53]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>vehicle_claim</remote-name>
+              <remote-type>20</remote-type>
+              <local-name>[vehicle_claim]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>vehicle_claim</remote-alias>
+              <ordinal>34</ordinal>
+              <family>insurance</family>
+              <local-type>integer</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>726</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[insurance_D4CD2126C51F4489B88E774670F00B53]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>auto_make</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[auto_make]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>auto_make</remote-alias>
+              <ordinal>35</ordinal>
+              <family>insurance</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>14</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='1' name='LEN_RIN_S2' />
+              <object-id>[insurance_D4CD2126C51F4489B88E774670F00B53]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>auto_model</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[auto_model]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>auto_model</remote-alias>
+              <ordinal>36</ordinal>
+              <family>insurance</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>39</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='1' name='LEN_RIN_S2' />
+              <object-id>[insurance_D4CD2126C51F4489B88E774670F00B53]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>auto_year</remote-name>
+              <remote-type>20</remote-type>
+              <local-name>[auto_year]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>auto_year</remote-alias>
+              <ordinal>37</ordinal>
+              <family>insurance</family>
+              <local-type>integer</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>21</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[insurance_D4CD2126C51F4489B88E774670F00B53]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>fraud_reported</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[fraud_reported]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>fraud_reported</remote-alias>
+              <ordinal>38</ordinal>
+              <family>insurance</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>2</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='1' name='LEN_RIN_S2' />
+              <object-id>[insurance_D4CD2126C51F4489B88E774670F00B53]</object-id>
+            </metadata-record>
+          </metadata-records>
+        </connection>
+      </extract>
+      <layout dim-ordering='alphabetic' measure-ordering='alphabetic' show-structure='true' />
+      <style>
+        <style-rule element='mark'>
+          <encoding attr='color' field='[none:Forecast Indicator:nk]' type='palette'>
+            <map to='#4e79a7'>
+              <bucket>&quot;Actual&quot;</bucket>
+            </map>
+            <map to='#a0cbe8'>
+              <bucket>&quot;Estimate&quot;</bucket>
+            </map>
+          </encoding>
+        </style-rule>
+      </style>
+      <semantic-values>
+        <semantic-value key='[Country].[Name]' value='&quot;India&quot;' />
+      </semantic-values>
+      <default-sorts>
+        <manual-sort column='[none:Forecast Indicator:nk]' direction='ASC'>
+          <dictionary>
+            <bucket>&quot;Actual&quot;</bucket>
+            <bucket>&quot;Estimate&quot;</bucket>
+          </dictionary>
+        </manual-sort>
+      </default-sorts>
+      <object-graph>
+        <objects>
+          <object caption='insurance' id='insurance_D4CD2126C51F4489B88E774670F00B53'>
+            <properties context=''>
+              <relation connection='excel-direct.1xrawqh1qj545t1gn8jr00wtmti1' name='insurance' table='[insurance$]' type='table'>
+                <columns gridOrigin='A1:AM1001:no:A1:AM1001:0' header='yes' outcome='2'>
+                  <column datatype='integer' name='months_as_customer' ordinal='0' />
+                  <column datatype='integer' name='age' ordinal='1' />
+                  <column datatype='integer' name='policy_number' ordinal='2' />
+                  <column datatype='date' name='policy_bind_date' ordinal='3' />
+                  <column datatype='string' name='policy_state' ordinal='4' />
+                  <column datatype='string' name='policy_csl' ordinal='5' />
+                  <column datatype='integer' name='policy_deductable' ordinal='6' />
+                  <column datatype='real' name='policy_annual_premium' ordinal='7' />
+                  <column datatype='integer' name='umbrella_limit' ordinal='8' />
+                  <column datatype='integer' name='insured_zip' ordinal='9' />
+                  <column datatype='string' name='insured_sex' ordinal='10' />
+                  <column datatype='string' name='insured_education_level' ordinal='11' />
+                  <column datatype='string' name='insured_occupation' ordinal='12' />
+                  <column datatype='string' name='insured_hobbies' ordinal='13' />
+                  <column datatype='string' name='insured_relationship' ordinal='14' />
+                  <column datatype='integer' name='capital-gains' ordinal='15' />
+                  <column datatype='integer' name='capital-loss' ordinal='16' />
+                  <column datatype='date' name='incident_date' ordinal='17' />
+                  <column datatype='string' name='incident_type' ordinal='18' />
+                  <column datatype='string' name='collision_type' ordinal='19' />
+                  <column datatype='string' name='incident_severity' ordinal='20' />
+                  <column datatype='string' name='authorities_contacted' ordinal='21' />
+                  <column datatype='string' name='incident_state' ordinal='22' />
+                  <column datatype='string' name='incident_city' ordinal='23' />
+                  <column datatype='string' name='incident_location' ordinal='24' />
+                  <column datatype='integer' name='incident_hour_of_the_day' ordinal='25' />
+                  <column datatype='integer' name='number_of_vehicles_involved' ordinal='26' />
+                  <column datatype='string' name='property_damage' ordinal='27' />
+                  <column datatype='integer' name='bodily_injuries' ordinal='28' />
+                  <column datatype='integer' name='witnesses' ordinal='29' />
+                  <column datatype='string' name='police_report_available' ordinal='30' />
+                  <column datatype='integer' name='total_claim_amount' ordinal='31' />
+                  <column datatype='integer' name='injury_claim' ordinal='32' />
+                  <column datatype='integer' name='property_claim' ordinal='33' />
+                  <column datatype='integer' name='vehicle_claim' ordinal='34' />
+                  <column datatype='string' name='auto_make' ordinal='35' />
+                  <column datatype='string' name='auto_model' ordinal='36' />
+                  <column datatype='integer' name='auto_year' ordinal='37' />
+                  <column datatype='string' name='fraud_reported' ordinal='38' />
+                </columns>
+              </relation>
+            </properties>
+            <properties context='extract'>
+              <relation name='Extract' table='[Extract].[Extract]' type='table' />
+            </properties>
+          </object>
+        </objects>
+      </object-graph>
+    </datasource>
+  </datasources>
+  <worksheets>
+    <worksheet name='Box &amp; Whisker Plot'>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='insurance (insurance)' name='federated.1iorqeq1r20ysr15hy6a90okvbc4' />
+          </datasources>
+          <datasource-dependencies datasource='federated.1iorqeq1r20ysr15hy6a90okvbc4'>
+            <column caption='Auto Make' datatype='string' name='[auto_make]' role='dimension' type='nominal' />
+            <column-instance column='[auto_make]' derivation='None' name='[none:auto_make:nk]' pivot='key' type='nominal' />
+            <column-instance column='[policy_number]' derivation='None' name='[none:policy_number:ok]' pivot='key' type='ordinal' />
+            <column caption='Policy Number' datatype='integer' name='[policy_number]' role='dimension' type='ordinal' />
+            <column-instance column='[vehicle_claim]' derivation='Sum' name='[sum:vehicle_claim:qk]' pivot='key' type='quantitative' />
+            <column caption='Vehicle Claim' datatype='integer' name='[vehicle_claim]' role='measure' type='quantitative' />
+          </datasource-dependencies>
+          <aggregation value='true' />
+        </view>
+        <style />
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Circle' />
+            <encodings>
+              <lod column='[federated.1iorqeq1r20ysr15hy6a90okvbc4].[none:policy_number:ok]' />
+            </encodings>
+            <reference-line axis-column='[federated.1iorqeq1r20ysr15hy6a90okvbc4].[sum:vehicle_claim:qk]' boxplot-mark-exclusion='false' boxplot-whisker-type='standard' enable-instant-analytics='true' formula='average' id='refline0' label-type='automatic' probability='95' scope='per-cell' symmetric='false' value-column='[federated.1iorqeq1r20ysr15hy6a90okvbc4].[sum:vehicle_claim:qk]' z-order='1' />
+            <style>
+              <style-rule element='mark'>
+                <format attr='size' value='0.25' />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows>[federated.1iorqeq1r20ysr15hy6a90okvbc4].[sum:vehicle_claim:qk]</rows>
+        <cols>[federated.1iorqeq1r20ysr15hy6a90okvbc4].[none:auto_make:nk]</cols>
+      </table>
+      <simple-id uuid='{B4421F80-4B25-4244-AE63-23ACE9A9B34C}' />
+    </worksheet>
+    <worksheet name='Forecasting'>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='insurance (insurance)' name='federated.1iorqeq1r20ysr15hy6a90okvbc4' />
+          </datasources>
+          <datasource-dependencies datasource='federated.1iorqeq1r20ysr15hy6a90okvbc4'>
+            <column-instance column='[total_claim_amount]' derivation='Sum' forecast-column-base='[sum:total_claim_amount:qk]' forecast-column-type='forecast-value' name='[fVal:sum:total_claim_amount:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[Forecast Indicator]' derivation='None' forecast-column-base='[Forecast Indicator]' forecast-column-type='forecast-indicator' name='[none:Forecast Indicator:nk]' pivot='key' type='nominal' />
+            <column caption='Policy Bind Date' datatype='date' name='[policy_bind_date]' role='dimension' type='ordinal' />
+            <column-instance column='[total_claim_amount]' derivation='Sum' name='[sum:total_claim_amount:qk]' pivot='key' type='quantitative' />
+            <column caption='Total Claim Amount' datatype='integer' name='[total_claim_amount]' role='measure' type='quantitative' />
+            <column-instance column='[policy_bind_date]' derivation='Year' name='[yr:policy_bind_date:ok]' pivot='key' type='ordinal' />
+          </datasource-dependencies>
+          <aggregation value='true' />
+        </view>
+        <style />
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Automatic' />
+            <encodings>
+              <color column='[federated.1iorqeq1r20ysr15hy6a90okvbc4].[none:Forecast Indicator:nk]' />
+            </encodings>
+          </pane>
+        </panes>
+        <rows>[federated.1iorqeq1r20ysr15hy6a90okvbc4].[fVal:sum:total_claim_amount:qk]</rows>
+        <cols>[federated.1iorqeq1r20ysr15hy6a90okvbc4].[yr:policy_bind_date:ok]</cols>
+        <forecast-specification auto-forecast-agg='false' band-confidence-level='95.000000' enabled='true' fill-type='fill-missing' forecast-agg='Year-Trunc' ignore-last='0' model-type='custom' range-periods='Year-Trunc' range-size='5' range-type='end-of' season-type='ets-none' show-prediction-bands='true' trend-type='ets-none' />
+      </table>
+      <simple-id uuid='{889B7541-0245-4B8F-B8EC-BACA69FFA8C4}' />
+    </worksheet>
+    <worksheet name='Reference Line'>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='insurance (insurance)' name='federated.1iorqeq1r20ysr15hy6a90okvbc4' />
+          </datasources>
+          <datasource-dependencies datasource='federated.1iorqeq1r20ysr15hy6a90okvbc4'>
+            <column caption='Authorities Contacted' datatype='string' name='[authorities_contacted]' role='dimension' type='nominal' />
+            <column-instance column='[authorities_contacted]' derivation='None' name='[none:authorities_contacted:nk]' pivot='key' type='nominal' />
+            <column caption='Property Claim' datatype='integer' name='[property_claim]' role='measure' type='quantitative' />
+            <column-instance column='[property_claim]' derivation='Sum' name='[sum:property_claim:qk]' pivot='key' type='quantitative' />
+          </datasource-dependencies>
+          <aggregation value='true' />
+        </view>
+        <style>
+          <style-rule element='cell'>
+            <format attr='width' field='[federated.1iorqeq1r20ysr15hy6a90okvbc4].[none:authorities_contacted:nk]' value='92' />
+          </style-rule>
+          <style-rule element='refline'>
+            <format attr='fill-above' id='refline0' value='#00000000' />
+            <format attr='fill-below' id='refline0' value='#00000000' />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Automatic' />
+            <reference-line axis-column='[federated.1iorqeq1r20ysr15hy6a90okvbc4].[sum:property_claim:qk]' enable-instant-analytics='true' formula='average' id='refline0' label-type='value' probability='95' scope='per-pane' value-column='[federated.1iorqeq1r20ysr15hy6a90okvbc4].[sum:property_claim:qk]' z-order='1' />
+            <style>
+              <style-rule element='pane'>
+                <format attr='minwidth' value='-1' />
+                <format attr='maxwidth' value='-1' />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows>[federated.1iorqeq1r20ysr15hy6a90okvbc4].[sum:property_claim:qk]</rows>
+        <cols>[federated.1iorqeq1r20ysr15hy6a90okvbc4].[none:authorities_contacted:nk]</cols>
+      </table>
+      <simple-id uuid='{D3095423-BEEB-4A37-9618-42A3FF0C46BC}' />
+    </worksheet>
+  </worksheets>
+  <windows saved-dpi-scale-factor='1.25' source-height='37'>
+    <window class='worksheet' name='Reference Line'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='title' />
+          </strip>
+        </edge>
+      </cards>
+      <viewpoint>
+        <highlight>
+          <color-one-way>
+            <field>[federated.1iorqeq1r20ysr15hy6a90okvbc4].[none:authorities_contacted:nk]</field>
+          </color-one-way>
+        </highlight>
+      </viewpoint>
+      <simple-id uuid='{550CF299-3731-4D4C-947D-1F36C4968F04}' />
+    </window>
+    <window class='worksheet' name='Box &amp; Whisker Plot'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='title' />
+          </strip>
+        </edge>
+      </cards>
+      <viewpoint>
+        <highlight>
+          <color-one-way>
+            <field>[federated.1iorqeq1r20ysr15hy6a90okvbc4].[none:auto_make:nk]</field>
+            <field>[federated.1iorqeq1r20ysr15hy6a90okvbc4].[none:policy_number:ok]</field>
+          </color-one-way>
+        </highlight>
+      </viewpoint>
+      <simple-id uuid='{8FCB5BCC-0FC6-420C-85C1-1C2E19BC5351}' />
+    </window>
+    <window class='worksheet' maximized='true' name='Forecasting'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='title' />
+          </strip>
+        </edge>
+        <edge name='right'>
+          <strip size='160'>
+            <card pane-specification-id='0' param='[federated.1iorqeq1r20ysr15hy6a90okvbc4].[none:Forecast Indicator:nk]' type='color' />
+          </strip>
+        </edge>
+      </cards>
+      <viewpoint>
+        <highlight>
+          <color-one-way>
+            <field>[federated.1iorqeq1r20ysr15hy6a90okvbc4].[qr:policy_bind_date:ok]</field>
+            <field>[federated.1iorqeq1r20ysr15hy6a90okvbc4].[tyr:incident_date:ok]</field>
+            <field>[federated.1iorqeq1r20ysr15hy6a90okvbc4].[yr:incident_date:ok]</field>
+            <field>[federated.1iorqeq1r20ysr15hy6a90okvbc4].[yr:policy_bind_date:ok]</field>
+          </color-one-way>
+        </highlight>
+      </viewpoint>
+      <simple-id uuid='{1E49E8A4-E28E-44B5-9368-1E448B4DF83C}' />
+    </window>
+  </windows>
+  <thumbnails>
+    <thumbnail height='192' name='Box &amp; Whisker Plot' width='192'>
+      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
+    </thumbnail>
+    <thumbnail height='192' name='Forecasting' width='192'>
+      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
+    </thumbnail>
+    <thumbnail height='192' name='Reference Line' width='192'>
+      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
+      AElFTkSuQmCC
+    </thumbnail>
+  </thumbnails>
+</workbook>
